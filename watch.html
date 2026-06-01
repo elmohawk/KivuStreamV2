@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>KivuStream Player</title>
+
+  <link rel="stylesheet"
+        href="style.css">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body class="watch-page">
+
+<!-- BACK BUTTON -->
+
+<a href="index.html"
+   class="back-btn">
+
+  ← Back
+
+</a>
+
+<!-- HERO -->
+
+<section id="movie-banner"
+         class="watch-hero">
+
+  <div class="watch-overlay">
+
+    <div class="watch-content">
+
+      <span id="movie-category"
+            class="watch-category">
+
+      </span>
+
+      <h1 id="movie-title">
+
+        Loading...
+
+      </h1>
+
+      <div class="watch-meta">
+
+        <span>
+          ⭐ 9.8
+        </span>
+
+        <span>
+          HD
+        </span>
+
+        <span>
+          2026
+        </span>
+
+      </div>
+
+      <p id="movie-description">
+
+      </p>
+
+      <div class="translator-box">
+
+        🎙 Translator:
+        <span id="movie-translator">
+          KivuStream
+        </span>
+
+      </div>
+
+      <div class="watch-buttons">
+
+        <button id="watch-btn"
+                class="watch-main-btn">
+
+          ▶ Watch Now
+
+        </button>
+
+        <button id="download-btn"
+                class="download-main-btn">
+
+          ⬇ Download
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- VIDEO PLAYER -->
+
+<section class="video-section">
+
+  <video id="player"
+         controls
+         playsinline>
+
+  </video>
+
+</section>
+
+<!-- EPISODES -->
+
+<section class="episodes-section">
+
+  <h2>
+    📺 Episodes
+  </h2>
+
+  <div id="episodes-container">
+
+  </div>
+
+</section>
+
+<!-- COMMENTS -->
+
+<section class="comments-section">
+
+  <h2>
+    💬 Comments
+  </h2>
+
+  <div class="comment-box">
+
+    <input id="commentInput"
+           placeholder="Write comment...">
+
+    <button onclick="addComment()">
+
+      Send
+
+    </button>
+
+  </div>
+
+  <div id="comments-list">
+
+  </div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
